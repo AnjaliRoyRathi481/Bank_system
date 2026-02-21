@@ -1,0 +1,12 @@
+{
+    "accounts": [
+        {
+            "account_number": "1001",
+            "account_type": "Savings",
+            "balance": 500,
+            "transactions": [
+                "Deposit \u00a3200"
+            ]
+        }
+    ]
+}

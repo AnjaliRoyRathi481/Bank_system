@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "user_id": "U001",
+      "name": "Anjali",
+      "accounts": [
+        {
+          "account_number": "1001",
+          "account_type": "Savings",
+          "balance": 1500,
+          "transactions": [
+            {
+              "type": "DEPOSIT",
+              "amount": 2000,
+              "timestamp": "2026-02-15 18:30:00"
+            },
+            {
+              "type": "WITHDRAW",
+              "amount": 500,
+              "timestamp": "2026-02-15 19:00:00"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
